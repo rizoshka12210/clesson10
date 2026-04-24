@@ -1,0 +1,14 @@
+/Users/rizoakramov/Desktop/lesson 10/bin/Debug/net10.0/lesson 10
+/Users/rizoakramov/Desktop/lesson 10/bin/Debug/net10.0/lesson 10.deps.json
+/Users/rizoakramov/Desktop/lesson 10/bin/Debug/net10.0/lesson 10.runtimeconfig.json
+/Users/rizoakramov/Desktop/lesson 10/bin/Debug/net10.0/lesson 10.dll
+/Users/rizoakramov/Desktop/lesson 10/bin/Debug/net10.0/lesson 10.pdb
+/Users/rizoakramov/Desktop/lesson 10/obj/Debug/net10.0/lesson 10.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rizoakramov/Desktop/lesson 10/obj/Debug/net10.0/lesson 10.AssemblyInfoInputs.cache
+/Users/rizoakramov/Desktop/lesson 10/obj/Debug/net10.0/lesson 10.AssemblyInfo.cs
+/Users/rizoakramov/Desktop/lesson 10/obj/Debug/net10.0/lesson 10.csproj.CoreCompileInputs.cache
+/Users/rizoakramov/Desktop/lesson 10/obj/Debug/net10.0/lesson 10.dll
+/Users/rizoakramov/Desktop/lesson 10/obj/Debug/net10.0/refint/lesson 10.dll
+/Users/rizoakramov/Desktop/lesson 10/obj/Debug/net10.0/lesson 10.pdb
+/Users/rizoakramov/Desktop/lesson 10/obj/Debug/net10.0/lesson 10.genruntimeconfig.cache
+/Users/rizoakramov/Desktop/lesson 10/obj/Debug/net10.0/ref/lesson 10.dll
